@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h1>General Knowledge Quiz</h1>
+
+    <div id="quiz-box">
+      <h2 id="question">Question will appear here</h2>
+      <input type="text" id="answer" placeholder="Type your answer..." autocomplete="off">
+
+      <button id="submit-btn">Submit Answer</button>
+
+      <p id="feedback"></p>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <h2>Your Score</h2>
+      <p id="score-text"></p>
+      <button onclick="location.reload()">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
